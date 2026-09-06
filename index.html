@@ -1,234 +1,182 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Nature's Platter</title>
-    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+   <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.1/css/all.css" integrity="sha512-x9WwyMYBnlXMNQ6kQ/Lyzu1NqIhLQKL5Oq6xByfXuRj7s9CskyCbLv/1IjqzJmXwFXWr0ov6jBV7Qbc0hh9nHg==" crossorigin="anonymous" referrerpolicy="no-referrer">
 </head>
 <body>
-    
-    <!-- Hero Section -->
-    <section class="min-h-screen bg-gray-50 flex items-center justify-center px-4 py-20">
-        <div class="max-w-4xl w-full">
-            <!-- Text Content -->
-            <div class="text-center mb-12">
-                <h1 class="text-5xl md:text-6xl font-bold mb-4 leading-tight">
-                    <span class="text-gray-900">Freshness</span>
-                    <span class="text-green-500"> You Can</span>
-                    <br />
-                    <span class="text-green-500">Count</span>
-                    <span class="text-gray-900"> On, Prices You'll Love!</span>
-                </h1>
-                <p class="text-gray-600 text-base md:text-lg max-w-2xl mx-auto">
-                    Shop your daily essentials at unbeatable prices. From fresh produce to pantry staples, we've got you covered every day!
-                </p>
-            </div>
+ 
+  <header class="bg-[#f1eee7]">
+    <!-- navigation -->
+    <nav class="grid grid-cols-2 md:grid-cols-3 gap-4 container mx-auto pt-2">
+      <img src="./assets/nav-logo.png" alt="" class="w-[120px] h-auto">
 
-            <!-- Image Content -->
-            <div class="flex justify-center">
-                <img 
-                    src="./assets/Hero Section-large.png" 
-                    alt="Fresh vegetables in shopping bag" 
-                    class="w-full max-w-xl object-contain"
-                />
-            </div>
-        </div>
+      <ul class="hidden md:flex gap-4 items-center">
+        <li><a href="">Products</a></li>
+        <li><a href="">Services</a></li>
+        <li><a href="">Contact us</a></li>
+      </ul>
+
+      <div class="hidden md:flex gap-3 items-center">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <i class="fa-solid fa-cart-shopping"></i>
+        <button class="rounded border border-green-500 font-semibold px-3 py-1">Login</button>
+        <button class="rounded bg-green-500 text-white font-semibold px-3 py-1">Register</button>
+      </div>
+      <span class="block md:hidden text-right"><i class="fa-solid fa-bars"></i></span>
+    </nav>
+
+    <!-- Banner -->
+    <section class="text-center py-[20px]">
+     <div class="max-w-[40%] mx-auto"> 
+
+      <h2 class="font-bold text-5xl mb-4">Freshness<span class="text-green-500 ">You Can <br> Count</span> On, Prices You’ll Love!</h2>
+
+      <p>Shop your daily essentials at unbeatable prices. From fresh produce to pantry staples, we’ve got you covered every day!</p></div>
+      <img src="./assets/Hero Section 1.png" alt="" class="mx-auto max-w-[550px] md:max-w-[820px]" >
     </section>
+  </header>
 
-    <!-- Services Section -->
-    <section class="py-16 px-4 bg-white">
-        <div class="max-w-7xl mx-auto">
-            <!-- Section Title -->
-            <h2 class="text-3xl font-bold text-green-600 mb-12">Services</h2>
+<!-- Services -->
+  <section class="container mx-auto my-[80px]">
+    <h2 class="text-green-500 font-bold text-4xl mb-3">Services</h2>
 
-            <!-- Services Cards Grid -->
-            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
-                <!-- Card 1: 24/7 Services -->
-                <div class="bg-yellow-50 rounded-lg p-8 text-center">
-                    <div class="mb-6 flex justify-center">
-                        <div class="w-32 h-32 bg-green-100 rounded-full flex items-center justify-center">
-                            <img class="w-20 h-20" src="./assets/service.png" alt="24/7 Services Icon" class="w-10 h-10" />
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-3">24/7 Services</h3>
-                    <p class="text-gray-600 text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                    </p>
-                </div>
+    <div class="grid grid-cols-3 gap-4">
 
-                <!-- Card 2: Fast Delivery -->
-                <div class="bg-yellow-50 rounded-lg p-8 text-center">
-                    <div class="mb-6 flex justify-center">
-                        <div class="w-32 h-32 bg-green-100 rounded-full flex items-center justify-center">
-                            <img class="w-20 h-20" src="./assets/delivery.png" alt="Fast Delivery Icon" class="w-10 h-10" />
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Fast Delivery</h3>
-                    <p class="text-gray-600 text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                    </p>
-                </div>
+<div class="text-center bg-[#efebe3] rounded-md p-4">
+  <div class="bg-white rounded-full flex justify-center h-[120px] w-[120px] items-center p-4 mx-auto">
+    <img src="./assets/service.png" alt="" class="mx-auto">
+  </div>
+  <h2 class="font-semibold text-2xl my-2">24/7 Services</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+</div>
 
-                <!-- Card 3: Healthy Products -->
-                <div class="bg-yellow-50 rounded-lg p-8 text-center">
-                    <div class="mb-6 flex justify-center">
-                        <div class="w-32 h-32 bg-green-100 rounded-full flex items-center justify-center">
-                            <img class="w-20 h-20" src="./assets/products.png" alt="Healthy Products Icon" class="w-10 h-10" />
-                        </div>
-                    </div>
-                    <h3 class="text-xl font-semibold text-gray-900 mb-3">Healthy Products</h3>
-                    <p class="text-gray-600 text-sm">
-                        Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt
-                    </p>
-                </div>
-            </div>
+<div class="text-center bg-[#efebe3] rounded-md p-4">
+  <div class="bg-white rounded-full flex justify-center h-[120px] w-[120px] items-center p-4 mx-auto"><img src="./assets/delivery.png" alt="" class="mx-auto"></div>
+  <h2 class="font-semibold text-2xl my-2">Fast Deliver</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididun</p>
+</div>
+
+<div class="text-center bg-[#efebe3] rounded-md p-4">
+  <div class="bg-white rounded-full flex justify-center h-[120px] w-[120px] items-center p-4 mx-auto" ><img src="./assets/products.png" alt="" class="mx-auto"></div>
+  <h2 class="font-semibold text-2xl my-2">Healthy Products</h2>
+  <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt</p>
+</div>
+   
+   </div>
+
+  </section>
+
+<!-- Products Section -->
+  <section class=" container mx-auto my-[80px]">
+
+    <h2 class="text-green-500 text-4xl font-bold mb-3">Popular Products</h2>
+
+    <div class="grid grid-cols-12 gap-4 ">
+      
+      <!-- 30% -->
+      <div class="col-span-12 md:col-span-3 space-y-3 bg-linear-to-br from-lime-500 to-lime-200 p-2 rounded-md">
+        <h2 class="font-semibold text-2xl">30% off</h2>
+        <p>Discover a world of treats, toys, and essentials handpicked for </p>
+        <button class="rounded border border-white-500 font-semibold px-3 py-1">Buy Now</button>
+        <img src="./assets/Mask group.png" class="h-[320px] -mt-[180px] " alt="">
+      </div>
+
+      <!-- Remaining 70% -->
+
+      <div class="col-span-12 md:col-span-9  grid sm:grid-cols-1 md:grid-cols-2 xl:grid-cols-3  gap-2 rounded-md">
+
+        <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
         </div>
-    </section>
+      </div>
 
-    <!-- Popular Products Section -->
-    <section class="py-16 px-4 bg-yellow-50">
-        <div class="max-w-7xl mx-auto">
-            <!-- Section Title -->
-            <h2 class="text-3xl font-bold text-green-600 mb-12">Popular Products</h2>
-
-            <!-- Main Container -->
-            <div class="grid grid-cols-1 lg:grid-cols-4 gap-6">
-                <!-- Promotional Banner -->
-                <div class="lg:col-span-1 bg-gradient-to-b from-lime-400 to-green-500 rounded-2xl p-6 text-white flex flex-col relative overflow-hidden min-h-[280px]">
-                    <div class="relative z-10">
-                        <h3 class="text-3xl font-bold mb-3">30% off</h3>
-                        <p class="text-sm mb-5 leading-relaxed max-w-[200px]">
-                            Discover a world of treats, toys, and essentials handpicked for
-                        </p>
-                        <button class="bg-white text-gray-900 font-semibold py-2.5 px-6 rounded-lg hover:bg-gray-100 transition text-sm">
-                            Buy Now
-                        </button>
-                    </div>
-                    <img src="./assets/Mask group.png" alt="Fresh vegetables" class="absolute bottom-0 right-0 w-[70%] object-contain" />
-                </div>
-
-                <!-- Products Grid -->
-                <div class="lg:col-span-3 grid grid-cols-2 sm:grid-cols-3 gap-4">
-                    <!-- Product Card 1 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/onion.png" alt="Onion 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Onion 1 KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 2 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/tomato.png" alt="Tomato 500g" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Tomato 500g</h4>
-                            <p class="text-gray-900 font-bold text-sm">$33.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 3 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/potato.png" alt="Potato 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Potato 1KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 4 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/tomato.png" alt="Tomato 500g" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Tomato 500g</h4>
-                            <p class="text-gray-900 font-bold text-sm">$33.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 5 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/onion.png" alt="Onion 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Onion 1 KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 6 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/potato.png" alt="Potato 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Potato 1KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                     <!-- Product Card 7 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/onion.png" alt="Onion 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Onion 1 KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                    <!-- Product Card 8 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/potato.png" alt="Potato 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Potato 1KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-                    <!-- Product Card 9 -->
-                    <div class="bg-white rounded-xl p-4 border border-gray-100 flex items-center gap-3">
-                        <img src="./assets/potato.png" alt="Potato 1KG" class="w-14 h-14 object-contain flex-shrink-0" />
-                        <div class="text-left">
-                            <div class="flex items-center gap-1 mb-1">
-                                <span class="text-yellow-400 text-xs">★</span>
-                                <span class="text-gray-700 text-xs">4.5</span>
-                            </div>
-                            <h4 class="font-semibold text-gray-900 text-xs leading-tight">Potato 1KG</h4>
-                            <p class="text-gray-900 font-bold text-sm">$39.99</p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
+        <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
         </div>
-    </section>
+
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+      <div class="flex gap-2 p-4 rounded-md border border-gray-400">
+        <img src="./assets/onion.png" alt="">
+        <div class="space-y-2">
+          <span>4.5</span>
+          <h2 class="font-bold text-shadow-md">Onion</h2>
+          <p>$39.00</p>
+        </div>
+      </div>
+
+
+      
+
+    </div>
+
+  </section>
+
 </body>
 </html>
